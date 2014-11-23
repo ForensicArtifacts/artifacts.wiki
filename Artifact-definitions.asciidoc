@@ -95,7 +95,21 @@ Currently the following different collector definition types are defined:
 | path_list | A list of file paths that can potentially be collected. The paths can use parameter expansion e.g. `%%environ_systemroot%%` (see below).
 |===
 
-==== Windows Registry collector definition
+==== Windows Registry key collector definition
+[source,yaml]
+----
+collectors:
+- collector_type: REGISTRY_KEY
+  args: {path_list: ['HKEY_USERS\%%users.sid%%\Software\Microsoft\Internet Explorer\TypedURLs\*']}
+----
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| path_list | A list of Windows Registry key paths that can potentially be collected. The paths can use parameter expansion e.g. `%%users.sid%%` (see below).
+|===
+
+==== Windows Registry value collector definition
 [source,yaml]
 ----
 - collector_type: REGISTRY_VALUE
@@ -107,7 +121,7 @@ Currently the following different collector definition types are defined:
 [cols="1,5",options="header"]
 |===
 | Value | Description
-| path_list | A list of Windows Registry key and value paths that can potentially be collected.
+| path_list | A list of Windows Registry key and value paths that can potentially be collected. The paths can use parameter expansion e.g. `%%users.sid%%` (see below).
 |===
 
 *WARNING: a current limitation in the specification is it does not support all Registry key and value paths.*
