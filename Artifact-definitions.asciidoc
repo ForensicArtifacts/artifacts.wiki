@@ -100,7 +100,9 @@ Currently the following different collector definition types are defined:
 ----
 collectors:
 - collector_type: REGISTRY_KEY
-  args: {path_list: ['HKEY_USERS\%%users.sid%%\Software\Microsoft\Internet Explorer\TypedURLs\*']}
+  args:
+    path_list:
+    - 'HKEY_USERS\%%users.sid%%\Software\Microsoft\Internet Explorer\TypedURLs\*'
 ----
 
 [cols="1,5",options="header"]
