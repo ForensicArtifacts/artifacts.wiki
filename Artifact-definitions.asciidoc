@@ -37,7 +37,8 @@ Every collector definition start with a `collector_type` followed by arguments e
 [source,yaml]
 ----
 - collector_type: FILE
-  args: {path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']}
+  args:
+    path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']
 ----
 
 [cols="1,5",options="header"]
