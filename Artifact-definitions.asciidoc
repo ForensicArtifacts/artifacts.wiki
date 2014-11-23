@@ -58,7 +58,7 @@ Currently the following different collector definition types are defined:
 |===
 | Value | Description
 | ARTIFACT | A collector definition that indicates which artifact(s) should be collected.
-| ENVIRONMENT | 
+| ENVIRONMENT | *TODO*
 | FILE | A collector definition that indicates which file(s) should be collected.
 | PATH | A collector definition that indicates which path(s) should be collected.
 | REGISTRY_KEY | A collector definition that indicates which Windows Registry key(s) should be collected.
