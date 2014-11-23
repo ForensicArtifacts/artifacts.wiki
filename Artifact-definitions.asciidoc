@@ -27,7 +27,7 @@ The artifact definition can have the following values:
 | collectors | A list of collector definitions (see below).
 | conditions | Optional list of conditions to when the artifact definition should apply (see below).
 | labels | Optional list of predefined labels (see below).
-| provides | *TODO*
+| provides | Optional list of *TODO*
 | supported_os | Optional list that indicates which operating systems the artifact definition applies to.
 | urls | Optional list of URLs with more contextual information.
 |===
