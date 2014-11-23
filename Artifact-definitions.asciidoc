@@ -1,3 +1,4 @@
+[NOTE]
 This document contains a description of the artifact definitions as-is.
 
 == Artifact definition
@@ -31,10 +32,70 @@ The artifact definition can have the following values:
 |===
 
 === Collector definition
+Every collector definition start with a `collector_type` followed by arguments e.g.
+
+[source,yaml]
+----
+- collector_type: FILE
+  args: {path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']}
+----
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| collector_type | The collector definition type.
+| args | A dictionary of keyword arguments specific to the type of collector definition.
+|===
+
+==== Collector definition types
+Currently the following different collector definition types are defined:
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| ARTIFACT | A collector definition that indicates which artifact(s) should be collected.
+| ENVIRONMENT | 
+| FILE | A collector definition that indicates which file(s) should be collected.
+| PATH | 
+| REGISTRY_KEY | 
+| REGISTRY_VALUE | 
+| WMI | 
+|===
+
+==== File collector definition
 *TODO*
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| path_list | A list of file paths that can potentially be collected. The paths can use parameter expansion e.g. `%%environ_systemroot%%` (see below).
+|===
 
 === Conditions
 *TODO*
 
 === Labels
+Currently the following different labels are defined:
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| Antivirus | Antivirus related artifacts, e.g. quarantine files.
+| Authentication | Authentication artifacts.
+| Browser | Web Browser artifacts.
+| Configuration Files | Configuration files artifacts.
+| Execution | Contain execution events.
+| External Media | Contain external media data or events e.g. USB drives.
+| KnowledgeBase | Artifacts used in knowledge base generation.
+| Logs | Contain log files.
+| Memory | Artifacts retrieved from Memory.
+| Network | Describe networking state.
+| Processes | Describe running processes.
+| Software | Installed software.
+| System | Core system artifacts.
+| Users | Information about users.
+| Rekall | Artifacts using the Rekall memory forensics framework.
+|===
+
+== Path parameter expansion
 *TODO*
