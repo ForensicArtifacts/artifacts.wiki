@@ -45,6 +45,7 @@ Every collector definition start with a `collector_type` followed by arguments e
 | Value | Description
 | collector_type | The collector definition type.
 | args | A dictionary of keyword arguments specific to the type of collector definition.
+| returned_types | Optional list of returned artifact definition types.
 |===
 
 ==== Collector definition types
@@ -62,9 +63,27 @@ Currently the following different collector definition types are defined:
 | WMI | 
 |===
 
-==== File collector definition
-*TODO*
+==== Artifact collector definition
+[source,yaml]
+----
+- collector_type: ARTIFACT
+  args:
+    artifact_list: [WindowsRunKeys, WindowsServices]
+  returned_types: [PersistenceFile]
+----
 
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| artifact_list | A list of artifact definitions that make up this "composite" artifact. This can also be used to group multiple artifact definitions into one for convenience.
+|===
+
+==== File collector definition
+[source,yaml]
+----
+- collector_type: FILE
+  args: {path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']}
+----
 [cols="1,5",options="header"]
 |===
 | Value | Description
