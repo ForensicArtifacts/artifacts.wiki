@@ -75,6 +75,8 @@ Currently the following different collector definition types are defined:
   returned_types: [PersistenceFile]
 ----
 
+Where the arguments (args) can contain the following values:
+
 [cols="1,5",options="header"]
 |===
 | Value | Description
@@ -88,6 +90,8 @@ Currently the following different collector definition types are defined:
   args:
     path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']
 ----
+
+Where the arguments (args) can contain the following values:
 
 [cols="1,5",options="header"]
 |===
@@ -105,6 +109,8 @@ collectors:
     - 'HKEY_USERS\%%users.sid%%\Software\Microsoft\Internet Explorer\TypedURLs\*'
 ----
 
+Where the arguments (args) can contain the following values:
+
 [cols="1,5",options="header"]
 |===
 | Value | Description
@@ -120,6 +126,8 @@ collectors:
     - HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer\WindowsUpdate\CISCNF4654
 ----
 
+Where the arguments (args) can contain the following values:
+
 [cols="1,5",options="header"]
 |===
 | Value | Description
@@ -127,6 +135,22 @@ collectors:
 |===
 
 *WARNING: a current limitation in the specification is it does not support all Registry key and value paths.*
+
+==== Windows Management Instrumentation (WMI) query collector definition
+[source,yaml]
+----
+- collector_type: WMI
+  args:
+    query: SELECT * FROM Win32_UserAccount WHERE name='%%users.username%%'
+----
+
+Where the arguments (args) can contain the following values:
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| query | The Windows Management Instrumentation (WMI) query. The query can use parameter expansion e.g. `%%users.username%%` (see below).
+|===
 
 === Conditions
 *TODO*
