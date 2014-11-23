@@ -85,11 +85,29 @@ Currently the following different collector definition types are defined:
 - collector_type: FILE
   args: {path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']}
 ----
+
 [cols="1,5",options="header"]
 |===
 | Value | Description
 | path_list | A list of file paths that can potentially be collected. The paths can use parameter expansion e.g. `%%environ_systemroot%%` (see below).
 |===
+
+==== Windows Registry collector definition
+[source,yaml]
+----
+- collector_type: REGISTRY_VALUE
+  args:
+    path_list:
+    - HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer\WindowsUpdate\CISCNF4654
+----
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| path_list | A list of Windows Registry key and value paths that can potentially be collected.
+|===
+
+*WARNING: a current limitation in the specification is it does not support all Registry key and value paths.*
 
 === Conditions
 *TODO*
