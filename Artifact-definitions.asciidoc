@@ -1,0 +1,40 @@
+This document contains a description of the artifact definitions as-is.
+
+== Artifact definition
+The following example is the artifact definition for the Windows EVTX System Event Logs.
+
+[source,yaml]
+----
+name: SystemEventLogEvtx
+doc: Windows System Event log for Vista or later systems.
+collectors:
+- collector_type: FILE
+  args: {path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']}
+conditions: [os_major_version >= 6]
+labels: [Logs]
+supported_os: [Windows]
+urls: ['http://www.forensicswiki.org/wiki/Windows_XML_Event_Log_(EVTX)']
+----
+
+The artifact definition can have the following values:
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| name | The name. An unique string that identifies the artifact definition.
+| doc | The description (or documentation). A human readable string that describes the artifact definition.
+| collectors | A list of collector definitions (see below).
+| conditions | Optional list of conditions to when the artifact definition should apply (see below).
+| labels | Optional list of predefined labels (see below).
+| supported_os | List that indicates which operating systems the artifact definition applies to.
+| urls | Optional list of URLs with more contextual information.
+|===
+
+=== Collector definition
+*TODO*
+
+=== Conditions
+*TODO*
+
+=== Labels
+*TODO*
