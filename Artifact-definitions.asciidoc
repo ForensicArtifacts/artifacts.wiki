@@ -76,7 +76,7 @@ Currently the following different collector definition types are defined:
 [cols="1,5",options="header"]
 |===
 | Value | Description
-| artifact_list | A list of artifact definitions that make up this "composite" artifact. This can also be used to group multiple artifact definitions into one for convenience.
+| artifact_list | A list of artifact definition names that make up this "composite" artifact. This can also be used to group multiple artifact definitions into one for convenience.
 |===
 
 ==== File collector definition
