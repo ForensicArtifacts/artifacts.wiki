@@ -10,3 +10,7 @@ from the [ForensicArtifacts.com](http://forensicartifacts.com/) website.
 
 For some background on the artifacts system and how we expect it to be used see [this blackhat presentation](https://www.blackhat.com/us-14/archives.html#grr-find-all-the-badness-collect-all-the-things)
 and [youtube video](http://www.youtube.com/watch?v=DudGrSv26NY) from the GRR team.
+
+## External links
+* [GRR Artifacts](https://www.blackhat.com/docs/us-14/materials/us-14-Castle-GRR-Find-All-The-Badness-Collect-All-The-Things-WP.pdf), by Greg Castle, Blackhat 2014
+* [Artifact YAML Style Guide](https://github.com/google/grr-doc/blob/master/artifact_yaml_style.adoc), by the GRR project
