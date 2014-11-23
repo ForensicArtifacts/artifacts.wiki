@@ -129,7 +129,7 @@ Currently the following different labels are defined:
 | External Media | Contain external media data or events e.g. USB drives.
 | KnowledgeBase | Artifacts used in knowledge base generation.
 | Logs | Contain log files.
-| Memory | Artifacts retrieved from Memory.
+| Memory | Artifacts retrieved from memory.
 | Network | Describe networking state.
 | Processes | Describe running processes.
 | Software | Installed software.
