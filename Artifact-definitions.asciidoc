@@ -83,7 +83,8 @@ Currently the following different collector definition types are defined:
 [source,yaml]
 ----
 - collector_type: FILE
-  args: {path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']}
+  args:
+    path_list: ['%%environ_systemroot%%\System32\winevt\Logs\System.evtx']
 ----
 
 [cols="1,5",options="header"]
