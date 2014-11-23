@@ -27,7 +27,7 @@ The artifact definition can have the following values:
 | collectors | A list of collector definitions (see below).
 | conditions | Optional list of conditions to when the artifact definition should apply (see below).
 | labels | Optional list of predefined labels (see below).
-| supported_os | List that indicates which operating systems the artifact definition applies to.
+| supported_os | Optional list that indicates which operating systems the artifact definition applies to.
 | urls | Optional list of URLs with more contextual information.
 |===
 
@@ -44,9 +44,11 @@ Every collector definition start with a `collector_type` followed by arguments e
 [cols="1,5",options="header"]
 |===
 | Value | Description
-| collector_type | The collector definition type.
 | args | A dictionary of keyword arguments specific to the type of collector definition.
+| collector_type | The collector definition type.
+| conditions | Optional list of conditions to when the artifact definition should apply (see below).
 | returned_types | Optional list of returned artifact definition types.
+| supported_os | Optional list that indicates which operating systems the artifact definition applies to.
 |===
 
 ==== Collector definition types
