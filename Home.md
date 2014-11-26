@@ -28,5 +28,6 @@ An object of digital archaeological interest.
 Where digital archaeological roughly refers to computer forensics without the forensic (legal) context.
 
 ## External links
+* [ForensicsArtifacts.com ... the definitive database](http://forensicartifacts.com/)
 * [GRR Artifacts](https://www.blackhat.com/docs/us-14/materials/us-14-Castle-GRR-Find-All-The-Badness-Collect-All-The-Things-WP.pdf), by Greg Castle, Blackhat 2014
 * [Artifact YAML Style Guide](https://github.com/google/grr-doc/blob/master/artifact_yaml_style.adoc), by the GRR project
