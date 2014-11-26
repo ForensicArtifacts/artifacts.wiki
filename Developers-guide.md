@@ -18,6 +18,8 @@ git pull upstream master
 
 Make your changes and commit them to your personal fork.
 
+Please follow the [Artifact YAML Style Guide](https://github.com/google/grr-doc/blob/master/artifact_yaml_style.adoc).
+
 When ready for review, create a pull request and include:
 ```
 @username for review.
