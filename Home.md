@@ -11,6 +11,23 @@ from the [ForensicArtifacts.com](http://forensicartifacts.com/) website.
 For some background on the artifacts system and how we expect it to be used see [this blackhat presentation](https://www.blackhat.com/us-14/archives.html#grr-find-all-the-badness-collect-all-the-things)
 and [youtube video](http://www.youtube.com/watch?v=DudGrSv26NY) from the GRR team.
 
+## Terminology
+The term artifact (or artefact) is widely used within computer forensics, though there is no official definition of this term.
+
+The definition closest to the meaning of the word within computer forensics is that of the word artifact within [archaeology](http://en.wikipedia.org/wiki/Artifact_(archaeology)). The term should not be confused with the word artifact used within [software development](http://en.wikipedia.org/wiki/Artifact_(software_development)).
+
+If archaeology defines an artifact as:
+```
+something made or given shape by man, such as a tool or a work of art, esp an object of archaeological interest
+```
+
+The definition of artifact within computer forensics could be:
+```
+An object of digital archaeological interest.
+```
+
+Where digital archaeological roughly refers to computer forensics without the forensic (legal) context.
+
 ## External links
 * [GRR Artifacts](https://www.blackhat.com/docs/us-14/materials/us-14-Castle-GRR-Find-All-The-Badness-Collect-All-The-Things-WP.pdf), by Greg Castle, Blackhat 2014
 * [Artifact YAML Style Guide](https://github.com/google/grr-doc/blob/master/artifact_yaml_style.adoc), by the GRR project
