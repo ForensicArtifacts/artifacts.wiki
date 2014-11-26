@@ -18,8 +18,8 @@ The definition closest to the meaning of the word within computer forensics is t
 
 If archaeology defines an artifact as:
 ```
-something made or given shape by man, such as a tool or a work of art,
-esp an object of archaeological interest
+something made or given shape by man, such as a tool or
+a work of art, esp an object of archaeological interest
 ```
 
 The definition of artifact within computer forensics could be:
