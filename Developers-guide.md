@@ -12,9 +12,9 @@ If you're contributing python code, check with us on the mailing list first,
 especially if it's something big.
 
 We use the github [fork and pull review
-process](link:https://help.github.com/articles/using-pull-requests) to review
-all contributions. First, fork the [Artifact
-repository](https://github.com/ForensicArtifacts/artifacts) by following [the
+process](https://help.github.com/articles/using-pull-requests) to review
+all contributions. First, fork the artifact
+repository by following [the
 github instructions](https://help.github.com/articles/fork-a-repo). Then check out your personal fork:
 
 ```
