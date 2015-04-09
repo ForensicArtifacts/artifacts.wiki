@@ -52,22 +52,22 @@ Every source definition start with a `type` followed by arguments e.g.
 | supported_os | Optional list that indicates which operating systems the artifact definition applies to.
 |===
 
-==== Collector definition types
-Currently the following different collector definition types are defined:
+==== Source types
+Currently the following different source types are defined:
 
 [cols="1,5",options="header"]
 |===
 | Value | Description
-| ARTIFACT | A collector definition that indicates which artifact(s) should be collected.
-| ENVIRONMENT | *TODO*
-| FILE | A collector definition that indicates which file(s) should be collected.
-| PATH | A collector definition that indicates which path(s) should be collected.
-| REGISTRY_KEY | A collector definition that indicates which Windows Registry key(s) should be collected.
-| REGISTRY_VALUE | A collector definition that indicates which Windows Registry value(s) should be collected.
-| WMI | A collector definition that indicates which Windows Management Instrumentation (WMI) query results should be collected.
+| ARTIFACT | A source that consists of other artifacts.
+| COMMAND | A source that indicates the output of a command.
+| FILE | A source that indicates the contents of files.
+| PATH | A source that indicates the contents of paths.
+| REGISTRY_KEY | A source that indicates the contents of Windows Registry keys.
+| REGISTRY_VALUE | A source that indicates the contents of Windows Registry values.
+| WMI | A source that indicates the output of Windows Management Instrumentation (WMI) queries.
 |===
 
-==== Artifact collector definition
+==== Artifact source
 [source,yaml]
 ----
 - type: ARTIFACT
@@ -84,7 +84,7 @@ Where `attributes` can contain the following values:
 | names | A list of artifact definition names that make up this "composite" artifact. This can also be used to group multiple artifact definitions into one for convenience.
 |===
 
-==== File collector definition
+==== File source
 [source,yaml]
 ----
 - type: FILE
@@ -100,7 +100,7 @@ Where `attributes` can contain the following values:
 | paths | A list of file paths that can potentially be collected. The paths can use parameter expansion e.g. `%%environ_systemroot%%` (see below).
 |===
 
-==== Windows Registry key collector definition
+==== Windows Registry key source
 [source,yaml]
 ----
 sources:
@@ -118,7 +118,7 @@ Where `attributes` can contain the following values:
 | keys | A list of Windows Registry key paths that can potentially be collected. The paths can use parameter expansion e.g. `%%users.sid%%` (see below).
 |===
 
-==== Windows Registry value collector definition
+==== Windows Registry value source
 [source,yaml]
 ----
 - type: REGISTRY_VALUE
@@ -137,7 +137,7 @@ Where `attributes` can contain the following values:
 
 *WARNING: a current limitation in the specification is it does not support all Registry key and value paths.*
 
-==== Windows Management Instrumentation (WMI) query collector definition
+==== Windows Management Instrumentation (WMI) query source
 [source,yaml]
 ----
 - type: WMI
