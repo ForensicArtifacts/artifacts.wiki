@@ -84,6 +84,24 @@ Where `attributes` can contain the following values:
 | names | A list of artifact definition names that make up this "composite" artifact. This can also be used to group multiple artifact definitions into one for convenience.
 |===
 
+==== Command source
+[source,yaml]
+----
+- type: COMMAND
+  attributes:
+    args: [-qa]
+    cmd: /bin/rpm
+----
+
+Where `attributes` can contain the following values:
+
+[cols="1,5",options="header"]
+|===
+| Value | Description
+| args | A list arguments to pass to the command.
+| cmd | The path of the command.
+|===
+
 ==== File source
 [source,yaml]
 ----
@@ -134,8 +152,6 @@ Where `attributes` can contain the following values:
 | Value | Description
 | key_value_pairs | A list of Windows Registry key paths and value names that can potentially be collected. The key path can use parameter expansion e.g. `%%users.sid%%` (see below).
 |===
-
-*WARNING: a current limitation in the specification is it does not support all Registry key and value paths.*
 
 ==== Windows Management Instrumentation (WMI) query source
 [source,yaml]
