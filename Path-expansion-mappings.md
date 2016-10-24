@@ -15,8 +15,8 @@ environ_allusersappdata | %ProgramData% | "C:\ProgramData"
 
 Environment variable | Path expansion
 --- | ---
-%CommonProgramFiles% | %%environ_programfiles%%\Common
-%CommonProgramFilesX86% | %%environ_programfilesx86%%\Common
+%CommonProgramFiles% | %%environ_programfiles%%\Common Files
+%CommonProgramFilesX86% | %%environ_programfilesx86%%\Common Files
 
 Also see:
 
