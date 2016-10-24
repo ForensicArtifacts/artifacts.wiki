@@ -9,8 +9,8 @@ environ_windir | %WinDir% | Windows directory typically "C:\Windows"
 environ_programfiles | %ProgramFiles% | Windows program files directory, typically "C:\Program Files"
 environ_programfilesx86 | %ProgramFilesX86% | Windows program files directory, typically "C:\Program Files (X86)"
 environ_systemdrive | %SystemDrive% | Windows system drive, typically "C:"
-environ_allusersprofile | | 
-environ_allusersappdata | |
+environ_allusersprofile | %AllUsersProfile% or %ProgramData% | 
+environ_allusersappdata | | 
 
 Also see:
 
