@@ -12,6 +12,12 @@ environ_systemdrive | %SystemDrive% | Windows system drive, typically "C:"
 environ_allusersprofile | | "C:\Users\All Users" (TODO: check if this maps to %AllUsersProfile%)
 environ_allusersappdata | %ProgramData% | "C:\ProgramData"
 
+
+Environment variable | Path expansion
+--- | ---
+%CommonProgramFiles% | %%environ_programfiles%%\Common
+%CommonProgramFilesX86% | %%environ_programfilesx86%%\Common
+
 Also see:
 
 * [Wikipedia: Environment variable](https://en.wikipedia.org/wiki/Environment_variable)
