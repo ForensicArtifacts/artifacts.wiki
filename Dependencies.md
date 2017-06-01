@@ -14,3 +14,11 @@ https://github.com/google/grr/blob/master/grr/parsers/osx_file_parser.py
 * OSXSPHardwareDataType
 * MacOSUsers (legacy: OSXUsers)
 
+https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
+
+* LinuxPasswdHomedirs
+* LinuxRelease
+* LinuxWtmp
+* MacOSUsers (legacy: OSXUsers)
+* NetgroupConfiguration
+
