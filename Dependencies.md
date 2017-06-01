@@ -12,8 +12,8 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * RootDiskVolumeUsage
 * TempEnvironmentVariable
 * UserShellFolders
-* WinCodePage
-* WinDomainName
+* WindowsCodePage (legacy: WinCodePage)
+* WindowsDomainName (legacy: WinDomainName)
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 * WindowsEnvironmentVariableAllUsersProfile (legacy: AllUsersProfileEnvironmentVariable)
 * WindowsEnvironmentVariableProgramFiles (legacy: ProgramFiles)
@@ -77,6 +77,7 @@ https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
 
 * TempEnvironmentVariable
 * WinPathEnvironmentVariable
+* WindowsCodePage (legacy: WinCodePage)
 * WindowsEnvironmentVariablePath
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
