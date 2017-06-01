@@ -4,7 +4,31 @@ Notes on other projects depending on artifact definitions
 
 https://github.com/google/grr/blob/master/grr/config/artifacts.py
 
-TODO
+* AllUsersAppDataEnvironmentVariable
+* AllUsersProfileEnvironmentVariable
+* CurrentControlSet
+* LinuxHardwareInfo
+* LinuxRelease
+* LinuxUserProfiles
+* MacOSUsers (legacy: OSXUsers)
+* OSXSPHardwareDataType
+* ProgramFiles
+* ProgramFilesx86
+* RootDiskVolumeUsage
+* SystemDriveEnvironmentVariable
+* SystemRoot
+* TempEnvironmentVariable
+* UserShellFolders
+* WinCodePage
+* WinDirEnvironmentVariable
+* WinDomainName
+* WindowsRegistryProfiles
+* WinPathEnvironmentVariable
+* WinTimeZone
+* WMIAccountUsersDomain
+* WMIComputerSystemProduct
+* WMILogicalDisks
+* WMIProfileUsersHomeDir
 
 https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
 
@@ -18,8 +42,6 @@ https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
 https://github.com/google/grr/blob/master/grr/lib/artifact_utils_test.py
 
 * MacOSUsers (legacy: OSXUsers)
-
-TODO
 
 https://github.com/google/grr/blob/master/grr/parsers/cron_file_parser.py
 
