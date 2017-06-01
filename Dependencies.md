@@ -21,4 +21,5 @@ https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
 * LinuxWtmp
 * MacOSUsers (legacy: OSXUsers)
 * NetgroupConfiguration
+* NssCacheLinuxPasswdHomedirs
 
