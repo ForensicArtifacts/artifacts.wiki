@@ -55,4 +55,16 @@ https://github.com/google/grr/blob/master/grr/parsers/osx_file_parser.py
 * OSXSPHardwareDataType
 * MacOSUsers (legacy: OSXUsers)
 
+https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
+
+* CurrentControlSet
+* TempEnvironmentVariable
+* WindowsRegistryCurrentControlSet
+* WinPathEnvironmentVariable
+* WindowsEnvironmentVariablePath
+* WinDirEnvironmentVariable
+* WindowsEnvironmentVariableWinDir
+* WindowsEnvironmentVariableTemp
+* WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
+
 ## Plaso (log2timeline)
