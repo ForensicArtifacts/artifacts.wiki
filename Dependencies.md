@@ -35,6 +35,7 @@ https://github.com/google/grr/endtoend_tests/artifacts.py
 * WindowsEnvironmentVariablePath (legacy: WinPathEnvironmentVariable)
 * WindowsEnvironmentVariableTemp (legacy: TempEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
+* WindowsUserShellFolders (legacy: UserShellFolders)
 
 https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
 
@@ -83,5 +84,6 @@ https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
 * WindowsEnvironmentVariableTemp (legacy: TempEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
+* WindowsUserShellFolders (legacy: UserShellFolders)
 
 ## Plaso (log2timeline)
