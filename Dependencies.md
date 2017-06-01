@@ -10,8 +10,6 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * MacOSUsers (legacy: OSXUsers)
 * OSXSPHardwareDataType
 * RootDiskVolumeUsage
-* TempEnvironmentVariable
-* UserShellFolders
 * WindowsCodePage (legacy: WinCodePage)
 * WindowsDomainName (legacy: WinDomainName)
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
@@ -21,10 +19,12 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WindowsEnvironmentVariableProgramFilesX86 (legacy: ProgramFilesx86)
 * WindowsEnvironmentVariableSystemDrive (legacy: SystemDriveEnvironmentVariable)
 * WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
+* WindowsEnvironmentVariableTemp (legacy: TempEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsRegistryProfiles
 * WindowsTimezone (legacy: WinTimeZone)
+* WindowsUserShellFolders (legacy: UserShellFolders)
 * WMIAccountUsersDomain
 * WMIComputerSystemProduct
 * WMILogicalDisks
@@ -33,6 +33,7 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 https://github.com/google/grr/endtoend_tests/artifacts.py
 
 * WindowsEnvironmentVariablePath (legacy: WinPathEnvironmentVariable)
+* WindowsEnvironmentVariableTemp (legacy: TempEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 
 https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
@@ -76,12 +77,11 @@ https://github.com/google/grr/blob/master/grr/parsers/osx_file_parser.py
 
 https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
 
-* TempEnvironmentVariable
 * WindowsCodePage (legacy: WinCodePage)
+* WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 * WindowsEnvironmentVariablePath (legacy: WinPathEnvironmentVariable)
+* WindowsEnvironmentVariableTemp (legacy: TempEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
-* WindowsEnvironmentVariableTemp
-* WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 
 ## Plaso (log2timeline)
