@@ -13,7 +13,6 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * TempEnvironmentVariable
 * UserShellFolders
 * WinCodePage
-* WinDirEnvironmentVariable
 * WinDomainName
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 * WindowsEnvironmentVariableAllUsersProfile (legacy: AllUsersProfileEnvironmentVariable)
@@ -21,6 +20,7 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WindowsEnvironmentVariableProgramFilesX86 (legacy: ProgramFilesx86)
 * WindowsEnvironmentVariableSystemDrive (legacy: SystemDriveEnvironmentVariable)
 * WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
+* WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsRegistryProfiles
 * WinPathEnvironmentVariable
@@ -29,6 +29,10 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WMIComputerSystemProduct
 * WMILogicalDisks
 * WMIProfileUsersHomeDir
+
+https://github.com/google/grr/endtoend_tests/artifacts.py
+
+* WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 
 https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
 
@@ -56,6 +60,7 @@ https://github.com/google/grr/blob/master/grr/lib/flows/general/collectors_core_
 
 * WindowsEnvironmentVariableSystemDrive (legacy: SystemDriveEnvironmentVariable)
 * WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
+* WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 
 https://github.com/google/grr/blob/master/grr/lib/flows/general/filesystem.py
 
@@ -73,9 +78,8 @@ https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
 * TempEnvironmentVariable
 * WinPathEnvironmentVariable
 * WindowsEnvironmentVariablePath
-* WinDirEnvironmentVariable
+* WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
-* WindowsEnvironmentVariableWinDir
 * WindowsEnvironmentVariableTemp
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 
