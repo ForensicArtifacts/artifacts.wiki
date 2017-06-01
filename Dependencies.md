@@ -9,11 +9,7 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * LinuxUserProfiles
 * MacOSUsers (legacy: OSXUsers)
 * OSXSPHardwareDataType
-* ProgramFiles
-* ProgramFilesx86
 * RootDiskVolumeUsage
-* SystemDriveEnvironmentVariable
-* SystemRoot
 * TempEnvironmentVariable
 * UserShellFolders
 * WinCodePage
@@ -21,6 +17,10 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WinDomainName
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 * WindowsEnvironmentVariableAllUsersProfile (legacy: AllUsersProfileEnvironmentVariable)
+* WindowsEnvironmentVariableProgramFiles (legacy: ProgramFiles)
+* WindowsEnvironmentVariableProgramFilesX86 (legacy: ProgramFilesx86)
+* WindowsEnvironmentVariableSystemDrive (legacy: SystemDriveEnvironmentVariable)
+* WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsRegistryProfiles
 * WinPathEnvironmentVariable
@@ -47,6 +47,19 @@ https://github.com/google/grr/blob/master/grr/parsers/cron_file_parser.py
 
 * LinuxCronTabs
 * MacOSCronTabs (legacy: OSXCronTabs)
+
+https://github.com/google/grr/blob/master/grr/lib/flows/general/artifact_fallbacks_test.py
+
+* WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
+
+https://github.com/google/grr/blob/master/grr/lib/flows/general/collectors_core_artifacts_test.py
+
+* WindowsEnvironmentVariableSystemDrive (legacy: SystemDriveEnvironmentVariable)
+* WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
+
+https://github.com/google/grr/blob/master/grr/lib/flows/general/filesystem.py
+
+* WindowsEnvironmentVariableSystemRoot (legacy: SystemRoot)
 
 https://github.com/google/grr/blob/master/grr/parsers/osx_file_parser.py
 
