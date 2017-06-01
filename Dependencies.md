@@ -16,6 +16,7 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WindowsDomainName (legacy: WinDomainName)
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
 * WindowsEnvironmentVariableAllUsersProfile (legacy: AllUsersProfileEnvironmentVariable)
+* WindowsEnvironmentVariablePath (legacy: WinPathEnvironmentVariable)
 * WindowsEnvironmentVariableProgramFiles (legacy: ProgramFiles)
 * WindowsEnvironmentVariableProgramFilesX86 (legacy: ProgramFilesx86)
 * WindowsEnvironmentVariableSystemDrive (legacy: SystemDriveEnvironmentVariable)
@@ -23,8 +24,7 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsRegistryProfiles
-* WinPathEnvironmentVariable
-* WinTimeZone
+* WindowsTimezone (legacy: WinTimeZone)
 * WMIAccountUsersDomain
 * WMIComputerSystemProduct
 * WMILogicalDisks
@@ -32,6 +32,7 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 
 https://github.com/google/grr/endtoend_tests/artifacts.py
 
+* WindowsEnvironmentVariablePath (legacy: WinPathEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 
 https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
@@ -76,9 +77,8 @@ https://github.com/google/grr/blob/master/grr/parsers/osx_file_parser.py
 https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
 
 * TempEnvironmentVariable
-* WinPathEnvironmentVariable
 * WindowsCodePage (legacy: WinCodePage)
-* WindowsEnvironmentVariablePath
+* WindowsEnvironmentVariablePath (legacy: WinPathEnvironmentVariable)
 * WindowsEnvironmentVariableWinDir (legacy: WinDirEnvironmentVariable)
 * WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsEnvironmentVariableTemp
