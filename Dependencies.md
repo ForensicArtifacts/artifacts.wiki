@@ -4,9 +4,6 @@ Notes on other projects depending on artifact definitions
 
 https://github.com/google/grr/blob/master/grr/config/artifacts.py
 
-* AllUsersAppDataEnvironmentVariable
-* AllUsersProfileEnvironmentVariable
-* CurrentControlSet
 * LinuxHardwareInfo
 * LinuxRelease
 * LinuxUserProfiles
@@ -22,6 +19,9 @@ https://github.com/google/grr/blob/master/grr/config/artifacts.py
 * WinCodePage
 * WinDirEnvironmentVariable
 * WinDomainName
+* WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
+* WindowsEnvironmentVariableAllUsersProfile (legacy: AllUsersProfileEnvironmentVariable)
+* WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsRegistryProfiles
 * WinPathEnvironmentVariable
 * WinTimeZone
@@ -57,12 +57,11 @@ https://github.com/google/grr/blob/master/grr/parsers/osx_file_parser.py
 
 https://github.com/google/grr/blob/master/grr/parsers/windows_registry_parser.py
 
-* CurrentControlSet
 * TempEnvironmentVariable
-* WindowsRegistryCurrentControlSet
 * WinPathEnvironmentVariable
 * WindowsEnvironmentVariablePath
 * WinDirEnvironmentVariable
+* WindowsRegistryCurrentControlSet (legacy: CurrentControlSet)
 * WindowsEnvironmentVariableWinDir
 * WindowsEnvironmentVariableTemp
 * WindowsEnvironmentVariableAllUsersAppData (legacy: AllUsersAppDataEnvironmentVariable)
