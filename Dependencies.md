@@ -23,3 +23,4 @@ https://github.com/google/grr/blob/master/grr/lib/artifact_test.py
 * NetgroupConfiguration
 * NssCacheLinuxPasswdHomedirs
 
+## Plaso (log2timeline)
