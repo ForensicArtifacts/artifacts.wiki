@@ -9,7 +9,7 @@ PYTHONPATH=. python run_tests.py
 Or on Windows:
 ```
 set PYTHONPATH=.
-C:\Python27\python.exe run_tests.py
+C:\Python39\python.exe run_tests.py
 ```
 
 If you're running git on Windows make sure you have autocrlf turned off otherwise the tests using the test text files will fail.
