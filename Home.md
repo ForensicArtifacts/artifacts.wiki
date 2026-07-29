@@ -7,9 +7,9 @@ For more information see:
 
 ### Project status
 
-Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
---- | --- | ---
-![test_tox](https://github.com/ForensicArtifacts/artifacts/workflows/test_tox/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/7gv9fwr269527cj1?svg=true)](https://ci.appveyor.com/project/forensicartifacts/artifacts) | [![codecov](https://codecov.io/gh/ForensicArtifacts/artifacts/branch/main/graph/badge.svg)](https://codecov.io/gh/ForensicArtifacts/artifacts)
+Status | [Codecov](https://codecov.io/)
+--- | ---
+![test_tox](https://github.com/ForensicArtifacts/artifacts/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/ForensicArtifacts/artifacts/branch/main/graph/badge.svg)](https://codecov.io/gh/ForensicArtifacts/artifacts)
 
 ### Wiki Pages
 
